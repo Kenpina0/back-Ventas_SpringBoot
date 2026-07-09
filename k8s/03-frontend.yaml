@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: 633079526033.dkr.ecr.us-east-1.amazonaws.com/front-despacho:latest
+          image: 232244094566.dkr.ecr.us-east-1.amazonaws.com/front-despacho:latest
           ports:
             - containerPort: 80
           resources:
@@ -50,4 +50,4 @@ spec:
     - port: 80
       targetPort: 80
       nodePort: 30080  
-  type: NodePort  
+  type: LoadBalancer  
